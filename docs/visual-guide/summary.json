@@ -1,0 +1,28 @@
+{
+  "rows": 71499,
+  "test_metrics": {
+    "MSE": 0.000599,
+    "RMSE": 0.024484,
+    "MAE": 0.019614,
+    "R2": 0.972398
+  },
+  "images": [
+    "01_pipeline_overview.png",
+    "02_train_test_split.png",
+    "03_feature_engineering.png",
+    "04_svr_epsilon_tube.png",
+    "05_svr_hyperparameters.png",
+    "06_rbf_kernel_idea.png",
+    "07_prediction_flow.png",
+    "08_target_distribution.png",
+    "09_correlation_heatmap.png",
+    "10_demand_supply_vs_surge.png",
+    "11_feature_effects.png",
+    "12_hourly_pattern.png",
+    "13_svr_predictions_vs_actual.png",
+    "14_error_distribution.png",
+    "15_model_comparison.png",
+    "16_tuning_heatmap.png",
+    "17_surge_curve.png"
+  ]
+}
