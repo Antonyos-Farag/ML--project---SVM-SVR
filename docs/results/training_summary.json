@@ -1,0 +1,59 @@
+{
+  "rows": 71499,
+  "train_rows": 57418,
+  "test_rows": 14081,
+  "cutoff": "2023-01-25 20:00:00",
+  "train_seconds": 255.18,
+  "fast_mode": false,
+  "features": [
+    "demand_supply_ratio",
+    "rain",
+    "temp_c",
+    "log_demand",
+    "log_supply",
+    "is_weekend"
+  ],
+  "target": "surge_multiplier_noisy",
+  "metrics": {
+    "Mean baseline | train": {
+      "MSE": 0.022073,
+      "RMSE": 0.148571,
+      "MAE": 0.1198,
+      "R2": 0.0
+    },
+    "Mean baseline | test": {
+      "MSE": 0.021718,
+      "RMSE": 0.14737,
+      "MAE": 0.118746,
+      "R2": -3.8e-05
+    },
+    "LinReg | train": {
+      "MSE": 0.002408,
+      "RMSE": 0.049072,
+      "MAE": 0.037875,
+      "R2": 0.890908
+    },
+    "LinReg | test": {
+      "MSE": 0.002347,
+      "RMSE": 0.048446,
+      "MAE": 0.037582,
+      "R2": 0.89193
+    },
+    "SVR | train": {
+      "MSE": 0.000612,
+      "RMSE": 0.024734,
+      "MAE": 0.019819,
+      "R2": 0.972285
+    },
+    "SVR | test": {
+      "MSE": 0.000599,
+      "RMSE": 0.024484,
+      "MAE": 0.019614,
+      "R2": 0.972398
+    }
+  },
+  "accuracy_within_5pct": {
+    "train_accuracy": 0.975095,
+    "test_accuracy": 0.974931
+  }
+}
